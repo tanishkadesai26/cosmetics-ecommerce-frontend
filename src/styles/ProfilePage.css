@@ -1,0 +1,39 @@
+.profile-page-container {
+  background: linear-gradient(135deg, #007bff 0%, #6610f2 100%);
+  overflow: hidden;
+  position: relative;
+}
+
+.animated-background {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+  animation: rotateBg 20s linear infinite;
+  z-index: 0;
+}
+
+@keyframes rotateBg {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.profile-panel {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  z-index: 1;
+}
+
+.profile-panel input.form-control {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: none;
+}
+
+.profile-panel input.form-control:read-only {
+  opacity: 0.8;
+}

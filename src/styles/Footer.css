@@ -1,0 +1,44 @@
+/* Footer.css */
+
+/* Base footer styling */
+footer.bg-light {
+  background-color: #e6e0f8; /* light purple */
+  color: #343a40; /* dark gray text for contrast */
+  padding: 20px 0;
+  font-size: 14px;
+  border-top: 1px solid #d0c4f0; /* slightly darker purple line */
+}
+
+/* Inner container */
+footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Inner text */
+footer .text-center.p-3 {
+  margin: 0;
+  padding: 10px 0;
+  font-weight: 500;
+}
+
+/* Optional: links inside footer */
+footer a {
+  color: #6f42c1; /* purple links */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #4b1d8b; /* darker purple on hover */
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  footer {
+    font-size: 13px;
+    padding: 15px 0;
+  }
+}
