@@ -2,11 +2,11 @@
 // This context manages the global authentication state for our application.
 // It provides the current user data and functions to log in, log out, and register.
 import React, { createContext, useState, useEffect, useRef } from "react";
-import authService from "../services/authservice";
 import { useNavigate } from "react-router-dom";
 
 //import 'jwt-decode' library to parse the JWT and extract claims like expriration time('exp').
 import{jwtDecode} from 'jwt-decode';
+import authService from '../services/authService';
 
 // Why we use createContext:
 // React Context provides a way to pass data through the component tree
