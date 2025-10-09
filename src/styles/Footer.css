@@ -1,44 +1,55 @@
-/* Footer.css */
+/* ================================
+   Pastel Theme Footer Styles
+   ================================ */
 
-/* Base footer styling */
-footer.bg-light {
-  background-color: #e6e0f8; /* light purple */
-  color: #343a40; /* dark gray text for contrast */
-  padding: 20px 0;
-  font-size: 14px;
-  border-top: 1px solid #d0c4f0; /* slightly darker purple line */
+/* General footer container */
+footer {
+  background-color: #fef6f9; /* soft pastel pink background */
+  color: #6b5b95; /* muted lavender text for elegance */
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease-in-out;
 }
 
-/* Inner container */
+/* Inner content area */
 footer .container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 15px;
+  padding: 1.5rem 1rem;
 }
 
-/* Inner text */
-footer .text-center.p-3 {
-  margin: 0;
-  padding: 10px 0;
+/* Footer text styling */
+footer .text-center {
+  color: #7a6fa1; /* soft purple tone */
   font-weight: 500;
+  opacity: 0.9;
+  animation: fadeInUp 0.8s ease-in-out;
 }
 
-/* Optional: links inside footer */
-footer a {
-  color: #6f42c1; /* purple links */
-  text-decoration: none;
-  transition: color 0.3s ease;
+/* Hover effect for interactivity */
+footer:hover {
+  background-color: #fdf1f6; /* slightly brighter pastel */
+  box-shadow: 0 -4px 20px rgba(150, 120, 200, 0.1);
 }
 
-footer a:hover {
-  color: #4b1d8b; /* darker purple on hover */
-  text-decoration: underline;
+/* Animation for smooth fade-in effect */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-/* Responsive adjustments */
+/* Responsive tweaks */
 @media (max-width: 768px) {
-  footer {
-    font-size: 13px;
-    padding: 15px 0;
+  footer .container {
+    padding: 1rem 0.5rem;
+  }
+  footer .text-center {
+    font-size: 0.9rem;
   }
 }

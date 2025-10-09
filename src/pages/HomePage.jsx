@@ -95,15 +95,15 @@ const HomePage = () => {
           {/* Main heading with Bootstrap classes and custom animation classes. */}
           <section className="hero-section">
             <div className="hero-text">
-              <h1>Timeless Style on Your Wrist</h1>
-              <p>“Where precision meets elegance — crafted for every moment.”</p>
+              <h1>Make Every Moment Stunning</h1>
+              <p>“Where Elegance Meets Radiance — Your Aura of Luxury. .”</p>
             <Link to="/products" className="btn btn-light btn-lg rounded-pill shadow-lg">
-             Start Shopping <FaArrowRight className="ms-2" />
+             Discover Beauty <FaArrowRight className="ms-2" />
           </Link>
           </div>
         <img
-          src="https://img.freepik.com/premium-photo/wrist-watch_842717-20219.jpg"
-          alt="Luxury wrist watch"
+          src=""
+          alt="logo"
         />
         </section>
 
@@ -117,8 +117,8 @@ const HomePage = () => {
       {/* The main content area for featured products. */}
       <main className="container-fluid  py-5 main-section">
         <div className="text-center mb-5">
-          <h2 className="fw-bold mb-2 text-dark"> Timeless Elegance. Perfect Precision.</h2>
-          <p className="lead text-muted"> Discover luxury wristwatches crafted to define your style.</p>
+          <h2 className="fw-bold mb-2 text-dark"> Premium Products for Your Radiance.</h2>
+          <p className="lead text-muted"> Transforming Everyday into Extraordinary.</p>
         </div>
         {/* A responsive grid layout for the product cards. */}
         <div className="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-5 px-5">

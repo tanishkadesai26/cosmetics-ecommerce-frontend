@@ -1,83 +1,106 @@
 body {
-  background-color: #F8F9FA; /* Light gray background */
+  background-color: #F5D6DE; /* slightly dark pink pastel background */
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
+
 .product-page-content {
   padding-bottom: 5rem;
 }
-/* Header Section */
+
+/* --- Header Section --- */
 .product-page-header {
-  background: linear-gradient(135deg, #1F2A40 0%, #3A5068 100%);
-  color: #FFFFFF;
+  background: linear-gradient(135deg, #EFA0B0 0%, #F3A3AC 100%); /* dark pink pastel gradient */
+  color: #FFFFFF; 
   padding: 5rem 0;
   text-align: center;
   margin-bottom: 2rem;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
+
 .product-page-header h1 {
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
 }
-/* Product Card */
+
+/* --- Product Card --- */
 .product-card {
   border: none;
   border-radius: 15px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   overflow: hidden;
-  background-color: #FFFFFF;
+  background-color: #F8C8D1; /* dark pink pastel card */
 }
+
 .product-card:hover {
   transform: translateY(-10px);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
+
 .product-card-img-container {
   overflow: hidden;
-  border-bottom: 1px solid #eee;
-  background-color: #F1F1F1;
+  border-bottom: 1px solid #EEE;
+  background-color: #F3A3AC; /* slightly darker pink */
 }
+
 .product-card-img-container img {
   width: 100%;
   height: 250px;
   object-fit: cover;
   transition: transform 0.3s ease;
 }
+
 .product-card:hover img {
   transform: scale(1.05);
 }
+
 .card-body {
   padding: 1.5rem;
 }
+
 .card-title {
-  color: #333;
+  color: #8B2C4B; /* dark pink/pastel text */
   font-size: 1.25rem;
   margin-bottom: 0.5rem;
 }
+
 .card-text {
-  color: #0b0707;
+  color: #4C1F2F; /* darker muted text */
 }
+
 .text-primary {
-  color: #007BFF !important; /* A more vibrant blue */
+  color: #FFB6C1 !important; /* pastel pink accent */
 }
-/* Buttons */
+
+/* --- Buttons --- */
 .btn-add-to-cart {
-  background-color: #007BFF;
-  border-color: #007BFF;
+  background-color: #EFA0B0; /* dark pink pastel */
+  border-color: #EFA0B0;
+  color: #FFFFFF;
   transition: background-color 0.3s ease, transform 0.2s ease;
 }
+
 .btn-add-to-cart:hover {
-  background-color: #0056B3;
-  border-color: #004085;
+  background-color: #F3A3AC;
+  border-color: #F3A3AC;
   transform: scale(1.05);
 }
+
 .btn-view-details {
   border-radius: 20px;
   padding: 0.5rem 1.5rem;
   transition: all 0.3s ease;
+  background-color: #F8C8D1;
+  color: #8B2C4B;
+  border: 1px solid #8B2C4B;
 }
+
 .btn-view-details:hover {
-  background-color: #E9ECEF;
+  background-color: #FFB6C1;
+  color: #4C1F2F;
+  border-color: #FFB6C1;
 }
-/* Toast Message */
+
+/* --- Toast Message --- */
 .custom-toast-message {
   position: fixed;
   bottom: 20px;
@@ -90,12 +113,15 @@ body {
   animation: slideInUp 0.5s ease-out;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
+
 .custom-toast-message.success {
   background-color: #28A745;
 }
+
 .custom-toast-message.danger {
   background-color: #DC3545;
 }
+
 @keyframes slideInUp {
   from {
     transform: translateY(100%);
@@ -106,39 +132,20 @@ body {
     opacity: 1;
   }
 }
-/* Empty State */
+
+/* --- Empty State --- */
 .empty-state {
   padding: 5rem 0;
   color: #6C757D;
 }
+
 .empty-state svg {
   color: #ADB5BD !important;
 }
-/* Responsive Grid */
+
+/* --- Responsive Grid --- */
 @media (max-width: 768px) {
   .product-page-header {
     padding: 3rem 0;
   }
-}
-/* Add to the top of your ProductPage.css file */
-.hero-section {
-  background: linear-gradient(135deg, #1F2A40 0%, #3A5068 100%);
-  padding: 8rem 0;
-  border-bottom: 2px solid #555;
-}
-.hero-section h1 {
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-.search-bar .input-group-text {
-  background-color: #fff;
-  border-right: none;
-  color: #3A5068;
-}
-.search-bar .form-control {
-  border-left: none;
-}
-.search-bar .form-control:focus {
-  box-shadow: 0 0 0 0.25rem rgba(58, 80, 104, 0.25);
-  border-color: #3A5068;
 }

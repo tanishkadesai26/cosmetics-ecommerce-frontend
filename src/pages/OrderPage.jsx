@@ -257,7 +257,7 @@ const OrderPage = () => {
                 {/* Page Header */}
                 <div className="mb-4 text-center">
                     {/* Main title of the page. */}
-                    <h1 className="fw-bold mb-2 text-primary">Your Order History</h1>
+                    <h1 className="fw-bold mb-2 text-primary ">Your Order History</h1>
                     {/* Subtitle/tagline. */}
                     <p className="lead text-muted">
                         Review your past purchases and track your deliveries.

@@ -317,7 +317,7 @@ const EditProduct = () => {
                     disabled={loading}
                   >
                     {/* Conditional text display based on the loading state. */}
-                    {loading ? "Adding..." : "Add Product"}
+                    {loading ? "Adding..." : "Edit Product"}
                   </button>
                 </form>
                 {/* Message Display */}

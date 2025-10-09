@@ -1,7 +1,7 @@
 .product-page-container {
     min-height: 100vh;
-    background: #1A1A1A;
-    color: #fff;
+    background: #F5D6DE; /* slightly dark pink pastel background */
+    color: #3A1F2F; /* soft dark text for contrast */
     font-family: 'Poppins', sans-serif;
     position: relative;
     overflow: hidden;
@@ -9,6 +9,7 @@
     justify-content: center;
     align-items: center;
 }
+
 .product-split-container {
     display: flex;
     flex-direction: column;
@@ -17,11 +18,13 @@
     height: 100%;
     min-height: 100vh;
 }
+
 @media (min-width: 992px) {
     .product-split-container {
         flex-direction: row;
     }
 }
+
 /* --- Image Section (Left) --- */
 .product-image-section {
     flex: 1;
@@ -32,6 +35,7 @@
     position: relative;
     overflow: hidden;
 }
+
 .product-image-section::before {
     content: '';
     position: absolute;
@@ -39,10 +43,11 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: radial-gradient(circle, #E0EAFC, #F0F2F5);
+    background: radial-gradient(circle, #FFD1DA, #F5D6DE);
     opacity: 0.1;
     z-index: 0;
 }
+
 .product-hero-image {
     max-width: 100%;
     max-height: 80vh;
@@ -50,6 +55,7 @@
     transform: translate(var(--x, 0), var(--y, 0));
     transition: transform 0.2s ease-out;
 }
+
 /* --- Details Section (Right) --- */
 .product-details-section {
     flex: 1;
@@ -58,31 +64,37 @@
     justify-content: center;
     padding: 3rem;
 }
+
 .product-details-content {
     max-width: 600px;
     width: 100%;
 }
+
 /* --- Typography & Animations --- */
 .product-title-pro {
     font-size: 3rem;
     font-weight: 800;
-    color: #fff;
+    color: #8B2C4B; /* dark pink pastel title */
 }
+
 .product-description-pro {
     font-size: 1.1rem;
-    color: #B0B0B0;
+    color: #6C1F34; /* muted dark pink */
     font-weight: 300;
 }
+
 .product-price-pro {
     font-size: 3rem;
     font-weight: 800;
-    color: #6464FF;
+    color: #0b0a0a; /* bright pastel pink accent */
 }
+
 .product-stock-status-pro {
     font-size: 1.1rem;
     font-weight: 600;
-    color: #888;
+    color: #A04A63; /* soft dark pink */
 }
+
 /* Text entrance animations */
 @keyframes text-slide-in {
     from {
@@ -94,58 +106,67 @@
         transform: translateY(0);
     }
 }
+
 .animate__text-in {
     animation: text-slide-in 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
     opacity: 0;
 }
+
 .animate__delay-1 { animation-delay: 0.2s; }
 .animate__delay-2 { animation-delay: 0.4s; }
 .animate__delay-3 { animation-delay: 0.6s; }
 .animate__delay-4 { animation-delay: 0.8s; }
 .animate__delay-5 { animation-delay: 1s; }
 .animate__delay-6 { animation-delay: 1.2s; }
+
 /* --- Buttons --- */
 .back-button-pro {
     position: absolute;
     top: 2rem;
     left: 2rem;
     z-index: 20;
-    background: rgba(255, 255, 255, 0.1);
-    color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.2);
+    color: #8B2C4B;
+    border: 1px solid rgba(139, 44, 75, 0.4);
     padding: 0.75rem 1.5rem;
     border-radius: 50px;
     font-weight: 500;
     backdrop-filter: blur(5px);
     transition: all 0.3s ease;
 }
+
 .back-button-pro:hover {
     transform: translateY(-3px);
-    background: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.3);
 }
+
 .add-to-cart-btn-pro {
     width: 100%;
     font-size: 1.25rem;
     padding: 1rem 2rem;
     font-weight: bold;
     border-radius: 50px;
-    background: #6464FF;
-    border-color: #6464FF;
+    background: #EFA0B0; /* dark pink pastel button */
+    border-color: #EFA0B0;
+    color: #fff;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
 .add-to-cart-btn-pro:hover {
     transform: translateY(-5px);
-    background: #4E4EFF;
-    box-shadow: 0 10px 20px rgba(100, 100, 255, 0.4);
+    background: #F3A3AC;
+    box-shadow: 0 10px 20px rgba(243, 163, 172, 0.4);
 }
+
 .add-to-cart-btn-pro:disabled {
-    background: #444 !important;
-    border-color: #444 !important;
-    color: #888 !important;
+    background: #D1A0AA !important;
+    border-color: #D1A0AA !important;
+    color: #fff !important;
     cursor: not-allowed;
     transform: none;
     box-shadow: none;
 }
+
 /* --- Toast Notifications & State Messages --- */
 .toast-message {
     position: fixed;
@@ -153,17 +174,20 @@
     right: 2rem;
     padding: 1rem 1.5rem;
     border-radius: 0.5rem;
-    color: white;
+    color: #fff;
     z-index: 1050;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
     animation: text-slide-in 0.5s ease-out forwards;
 }
+
 .toast-message.success {
     background-color: #28A745;
 }
+
 .toast-message.danger {
     background-color: #DC3545;
 }
+
 .loading-state,
 .error-state,
 .not-found-state {
@@ -173,13 +197,15 @@
     justify-content: center;
     align-items: center;
     text-align: center;
-    background: #1A1A1A;
-    color: #fff;
+    background: #F5D6DE; /* dark pink pastel background for states */
+    color: #3A1F2F;
     font-size: 1.25rem;
 }
+
 .spin-animation {
     animation: spin 1s linear infinite;
 }
+
 @keyframes spin {
     from { transform: rotate(0deg); }
     to { transform: rotate(360deg); }

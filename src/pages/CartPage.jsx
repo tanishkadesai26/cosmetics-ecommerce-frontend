@@ -180,7 +180,7 @@ const CartPage = () => {
                     // Primary button styling.
                     className="btn btn-primary mt-3"
                 >
-                    // Button text.
+                    
                     Start Shopping
                 </button>
             </div>

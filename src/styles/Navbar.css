@@ -1,3 +1,4 @@
+/* --- Keyframes --- */
 @keyframes fadeInDown {
   from {
     opacity: 0;
@@ -8,57 +9,52 @@
     transform: translateY(0);
   }
 }
+
 @keyframes pulse {
-  0% {
+  0%, 100% {
     transform: scale(1);
   }
   50% {
     transform: scale(1.1);
   }
-  100% {
-    transform: scale(1);
-  }
 }
-/* --- Navbar Base Styles (Modernized) --- */
+
+/* --- Navbar Dark Maroon Theme --- */
 .navbar-dark-pro {
-  /* position: relative; */
-  /* background: #CBAACB  ; */
-  /* background: #F3C6C0  ; */
-  /* background: #F496F4  ; */
-  /* background: #5D2FB2  ; */
-  background: #D8B4DD;
+  background: rgba(77, 0, 51, 0.95); /* Dark maroon with transparency */
   backdrop-filter: blur(8px);
   padding: 1rem 0;
   animation: fadeInDown 0.8s ease-out forwards;
   z-index: 1030;
-  /* Keep this high so it's on top of other content */
+  position: relative;
 }
-/* The interactive glow effect */
+
+/* Interactive glow effect for dark maroon theme */
 .navbar-glow {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle at var(--x, 0px) 50%, rgba(239, 209, 16, 0.2) 0%, transparent 40%);
+  background: radial-gradient(circle at var(--x, 0px) 50%, rgba(255, 215, 0, 0.15) 0%, transparent 40%);
   transition: background 0.2s ease;
   pointer-events: none;
-  /* Prevents the glow from interfering with clicks */
 }
-/* --- Nav Links and Icons --- */
+
+/* --- Nav Links --- */
 .nav-link-pro {
-  color: #010101 !important;
-  transition: color 0.3s ease, transform 0.3s ease;
+  color: #E8DCDC !important; /* Soft light text on maroon */
   font-weight: 500;
   position: relative;
-  /* font-size: 1.5rem; */
-  /* overflow: hidden; */
+  transition: color 0.3s ease, transform 0.3s ease;
   z-index: 10;
 }
+
 .nav-link-pro:hover {
-  color: #fff !important;
+  color: #FFD700 !important; /* Golden hover for luxury feel */
   transform: translateY(-2px);
 }
+
 .nav-link-pro::after {
   content: '';
   position: absolute;
@@ -66,66 +62,74 @@
   left: 0;
   width: 100%;
   height: 2px;
-  background-color: #2575FC;
+  background-color: #FFD700; /* Golden underline */
   transform: scaleX(0);
   transform-origin: bottom right;
   transition: transform 0.3s ease-out;
 }
+
 .nav-link-pro:hover::after {
   transform: scaleX(1);
   transform-origin: bottom left;
 }
+
 .icon-pro {
   transition: transform 0.3s ease, color 0.3s ease;
 }
+
 .nav-link-pro:hover .icon-pro {
   transform: scale(1.2);
-  color: #fff;
+  color: #FFD700;
   animation: pulse 0.5s ease;
 }
+
 /* --- Brand Link --- */
 .navbar-brand.brand-link {
-  /* color: #A011A0; */
-  color: #4A154B;
+  color: #FFD700; /* Golden brand */
   font-size: 2.25rem;
   transition: text-shadow 0.3s ease;
   z-index: 10;
 }
+
 .navbar-brand.brand-link:hover {
-  text-shadow: 0 0 10px #F2E03F, 0 0 20px #F5E133;
+  text-shadow: 0 0 10px #FFD700, 0 0 20px #FFEC8B;
 }
-/* --- Buttons (Interactive) --- */
+
+/* --- Buttons --- */
 .nav-btn-pro {
   transition: all 0.3s ease;
   z-index: 10;
+  color: #E8DCDC;
+  border-color: #660033; /* Dark maroon border */
 }
+
 .nav-btn-pro:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+  color: #FFD700;
+  border-color: #FFD700;
 }
+
 .btn-outline-light.nav-btn-pro:hover {
-  background-color: #fff !important;
+  background-color: #FFD700 !important;
   color: #141414 !important;
 }
-/* --- Dropdown Menu (Animated) --- */
+
+/* --- Dropdown Menu --- */
 .dropdown-menu-pro {
-  background: rgba(30, 30, 30, 0.9);
+  background: rgba(90, 0, 60, 0.95); /* Dark maroon for dropdown */
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.3);
   animation: fadeInDown 0.4s ease-out;
 }
+
 .dropdown-item-pro {
-  color: #B0B0B0 !important;
+  color: #D0C0C0 !important;
   transition: all 0.2s ease;
 }
+
 .dropdown-item-pro:hover {
-  background-color: rgba(60, 60, 60, 0.7) !important;
-  color: #fff !important;
+  background-color: rgba(100, 0, 70, 0.8) !important;
+  color: #FFD700 !important;
   transform: translateX(5px);
 }
-
-
-
-
-
-
